@@ -1,0 +1,8 @@
+path: .
+
+train: images
+val: images
+
+names:
+  1: powerline_pole
+
