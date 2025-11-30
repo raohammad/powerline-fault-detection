@@ -24,7 +24,7 @@ All code for **training and inference** lives under `powerline-fault-detection/`
 - **Training pipeline**
   - `train.py` script that:
     - Loads a pre‑trained `yolov8n.pt` checkpoint.
-    - Fine‑tunes it on your annotated images.
+    - Fine‑tunes it on annotated images.
     - Writes training artifacts (metrics and weights) to `runs/detect/powerline_yolov8n/`.
 
 - **Inference pipeline**
@@ -55,12 +55,12 @@ powerline-fault-detection/
   train.py
   infer.py
   images/
-    Copy of IMG00108.JPG
-    Copy of IMG00109.JPG
+    IMG00108.JPG
+    IMG00109.JPG
     ...
   labels/
-    Copy of IMG00108.txt
-    Copy of IMG00109.txt
+    IMG00108.txt
+    IMG00109.txt
     ...
   runs/
     (created automatically by training/inference)
@@ -69,7 +69,7 @@ powerline-fault-detection/
 - `images/`: input JPG images.
 - `labels/`: YOLO‑format label files (one `.txt` per image).
 - `dataset.yaml`: dataset configuration for YOLOv8.
-- `train.py`: script to fine‑tune YOLOv8 on your labelled images.
+- `train.py`: script to fine‑tune YOLOv8 on labelled images.
 - `infer.py`: script to run inference using the trained model.
 - `powerline-pole-detection/runs/detect/powerline_inference`: results are produced under this directory
 
@@ -86,7 +86,7 @@ python train.py
 
 What this does:
 - Uses a pre‑trained `yolov8n.pt` as a starting point.
-- Trains on your images + labels specified in `dataset.yaml`.
+- Trains on images + labels specified in `dataset.yaml`.
 - Writes model checkpoints to `runs/detect/powerline_yolov8n/`.
 
 The main output model is typically:
